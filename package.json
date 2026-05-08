@@ -1,0 +1,24 @@
+{
+  "name": "nextjs-with-integrations",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Leash starter with Linear / Supabase / API route examples",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start -p ${PORT:-3000}",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@leash/sdk": "^0.3.3",
+    "@supabase/supabase-js": "^2.105.3",
+    "next": "^14.2.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "25.6.0",
+    "@types/react": "19.2.14",
+    "typescript": "6.0.2"
+  }
+}
