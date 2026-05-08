@@ -35,7 +35,7 @@ leash dev  # run locally with secrets injected
 | `src/app/api/issues/route.ts` | GET — fetches Gmail messages server-side via Leash SDK |
 | `src/app/api/notes/route.ts` | GET/POST — reads/writes a `notes` table in Supabase |
 | `supabase/schema.sql` | DDL for the `notes` table |
-| `.env.example` | Declares the env keys Leash injects |
+| `.env.example` | Declares **application** env keys (third-party API keys, integration tokens). Leash-managed vars like `SUPABASE_URL` are auto-injected and don't go here. |
 
 ## How the pieces connect
 
