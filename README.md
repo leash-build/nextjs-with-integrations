@@ -1,5 +1,7 @@
 # nextjs-with-integrations
 
+> **Looking for the polished example?** See [**daypilot**](https://github.com/leash-build/daypilot) — a single-screen "your day, planned by Claude" app that demonstrates the Leash SDK + bound DB + AI integration end-to-end with screenshots and a curated README. This repo is the lower-level reference for wiring your own integrations.
+
 Leash starter showing the integrations a real app uses end-to-end:
 
 - **Gmail** integration call from a server-side API route (`src/app/api/issues/route.ts`)
